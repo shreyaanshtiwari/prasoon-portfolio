@@ -108,7 +108,7 @@ export const portfolioData = {
     bioLeading: "I am the Co-Founder & Chief Operating Officer (COO) at SwadDesh, driving the operational backbone, supply chain integrity, vendor ecosystem, and growth execution.",
     bioParagraph1: "Building SwadDesh requires more than technology; it demands rigorous on-ground operational frameworks, quality assurance protocols, sub-48-hour transit windows, and trusted partnerships with multi-generational culinary artisans across India.",
     bioParagraph2: "From orchestrating regional artisan onboarding and unit economics to synchronizing cross-portal operations and customer fulfillment, I turn strategic vision into seamless, scalable execution.",
-    imagePath: "/prasoon-sharma.png",
+    imagePath: "/prasoon.png",
     imageAlt: "Prasoon Sharma — Co-Founder & COO, SwadDesh",
     profileRole: "CO-FOUNDER & COO",
     profileSubtitle: "Operations & Growth Strategy • SwadDesh",

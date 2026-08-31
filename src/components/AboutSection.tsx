@@ -91,7 +91,7 @@ export const AboutSection: React.FC = () => {
                   fill
                   priority
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
-                  className="object-cover object-top sm:object-[center_15%] group-hover:scale-105 transition-transform duration-700"
+                  className="object-cover object-[30%_20%] sm:object-[30%_18%] group-hover:scale-105 transition-transform duration-700"
                 />
                 {/* Subtle gradient vignette */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0C0709] via-transparent to-transparent opacity-80" />
