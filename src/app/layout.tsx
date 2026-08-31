@@ -24,54 +24,52 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Shreyansh Kumar Tiwari — Full Stack Vibe Coder & Founder of SwadDesh",
+  title: "Prasoon Sharma — Co-Founder & COO of SwadDesh",
   description:
-    "Personal digital portfolio and systems showcase of Shreyansh Kumar Tiwari. Full Stack Vibe Coder, Product Engineer, and Founder of SwadDesh. Engineering where technology meets Indian roots.",
+    "Personal digital portfolio and operations leadership showcase of Prasoon Sharma. Co-Founder & Chief Operating Officer (COO) of SwadDesh. Engineering scale, supply chains, and artisan networks for India's regional food heritage.",
   keywords: [
-    "Shreyansh Kumar Tiwari",
-    "Shreyansh Tiwari",
+    "Prasoon Sharma",
+    "Prasoon",
     "SwadDesh",
-    "Founder",
-    "Full Stack Vibe Coder",
-    "Full Stack Developer",
-    "Flutter",
-    "Dart",
-    "Java",
-    "Spring Boot",
-    "Next.js",
-    "TypeScript",
-    "FastAPI",
-    "Python",
-    "PostgreSQL",
-    "Supabase",
-    "B.Tech CSE",
-    "Awwwards Portfolio",
+    "Co-Founder",
+    "COO",
+    "Chief Operating Officer",
+    "Operations & Strategy",
+    "Supply Chain Management",
+    "Cold Chain Logistics",
+    "Artisan Food Network",
+    "Indian Heritage Food",
+    "Startups India",
+    "swaddesh.in",
   ],
-  authors: [{ name: "Shreyansh Kumar Tiwari", url: "https://github.com/shreyaanshtiwari" }],
-  creator: "Shreyansh Kumar Tiwari",
+  authors: [{ name: "Prasoon Sharma", url: "https://linkedin.com/in/prasoon-sharma" }],
+  creator: "Prasoon Sharma",
   openGraph: {
-    title: "Shreyansh Kumar Tiwari — Full Stack Vibe Coder & Founder of SwadDesh",
+    title: "Prasoon Sharma — Co-Founder & COO of SwadDesh",
     description:
-      "Technical mind. Cultural soul. Explore the products, systems, and journey of Shreyansh Kumar Tiwari.",
+      "Operational rigor. Cultural mission. Explore the supply chain architecture, vendor ecosystem, and leadership journey of Prasoon Sharma.",
     type: "website",
     locale: "en_US",
-    siteName: "Shreyansh Kumar Tiwari Portfolio",
+    siteName: "Prasoon Sharma Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shreyansh Kumar Tiwari — Full Stack Vibe Coder & Founder of SwadDesh",
+    title: "Prasoon Sharma — Co-Founder & COO of SwadDesh",
     description:
-      "Technical mind. Cultural soul. Building ideas into scalable production systems.",
+      "Operational rigor. Cultural mission. Scaling India's regional food heritage into a nationwide ecosystem.",
   },
   icons: {
     icon: [
-      { url: '/icon.png', sizes: '256x256', type: 'image/png' },
       { url: '/favicon.ico', sizes: 'any' },
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/icon.png', sizes: '256x256', type: 'image/png' },
     ],
     apple: [
-      { url: '/apple-icon.png', sizes: '256x256', type: 'image/png' },
+      { url: '/apple-icon.png', sizes: '180x180', type: 'image/png' },
     ],
   },
+  manifest: '/site.webmanifest',
   robots: {
     index: true,
     follow: true,
@@ -92,6 +90,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark scroll-smooth lenis">
+      <head>
+        <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-icon.png?v=2" />
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${playfair.variable} bg-[#0C0709] text-[#FAF7F2] antialiased selection:bg-[#5A0F1C] selection:text-[#F3E5AB]`}
       >

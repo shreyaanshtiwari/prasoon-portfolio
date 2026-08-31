@@ -73,12 +73,12 @@ export const Navigation: React.FC = () => {
             className="flex items-center gap-3 group text-left cursor-pointer select-none"
           >
             <div className="w-8 h-8 rounded-full border border-[#D4AF37]/40 bg-[#150D11] flex items-center justify-center text-[#D4AF37] font-editorial font-bold text-sm shadow-[0_0_12px_rgba(212,175,55,0.2)] group-hover:border-[#D4AF37] group-hover:shadow-[0_0_18px_rgba(212,175,55,0.4)] transition-all">
-              S
+              {portfolioData.personal.shortName.charAt(0)}
             </div>
             <div className="flex flex-col">
               <div className="flex items-center gap-2">
                 <span className="font-mono text-xs sm:text-sm font-semibold tracking-widest text-[#FAF7F2] group-hover:text-[#F3E5AB] transition-colors">
-                  SHREYANSH
+                  {portfolioData.personal.shortName.toUpperCase()}
                 </span>
                 <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37]/60"></span>
                 <span className="hidden sm:inline font-mono text-[10px] text-[#D4AF37] tracking-wider uppercase">
@@ -86,7 +86,7 @@ export const Navigation: React.FC = () => {
                 </span>
               </div>
               <span className="font-mono text-[9px] text-[#8E7B74] uppercase tracking-wider hidden sm:block">
-                Full Stack Vibe Coder &amp; Founder
+                {portfolioData.personal.title}
               </span>
             </div>
           </a>

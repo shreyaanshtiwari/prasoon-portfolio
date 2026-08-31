@@ -12,7 +12,7 @@ function getConfirmationEmailHtml(name: string, message: string, timestamp: stri
   <meta name="x-apple-disable-message-reformatting">
   <meta name="color-scheme" content="dark">
   <meta name="supported-color-schemes" content="dark">
-  <title>Transmission Received • Shreyansh Kumar Tiwari</title>
+  <title>Transmission Received • Prasoon Sharma</title>
   <style>
     @media only screen and (max-width: 600px) {
       .outer-table { padding: 12px 6px !important; }
@@ -48,10 +48,10 @@ function getConfirmationEmailHtml(name: string, message: string, timestamp: stri
                       ● TRANSMISSION ACKNOWLEDGED
                     </span>
                     <h1 class="header-heading" style="margin: 0; font-size: 22px; font-weight: 800; color: #FAF7F2; letter-spacing: -0.5px; line-height: 1.25;">
-                      Shreyansh Kumar Tiwari
+                      Prasoon Sharma
                     </h1>
                     <p style="margin: 4px 0 0 0; font-size: 12px; color: #ECC865; font-style: italic;">
-                      Full Stack Vibe Coder &bull; Founder of SwadDesh
+                      Co-Founder &amp; Chief Operating Officer &bull; SwadDesh
                     </p>
                   </td>
                 </tr>
@@ -92,10 +92,10 @@ function getConfirmationEmailHtml(name: string, message: string, timestamp: stri
                       FLAGSHIP VENTURE &bull; PRE-LAUNCH LIVE
                     </span>
                     <h3 class="swaddesh-title" style="margin: 0 0 5px 0; font-size: 16px; color: #FAF7F2;">
-                      SwadDesh • Regional Taste Portal
+                      SwadDesh • Regional Taste &amp; Operations Portal
                     </h3>
                     <p style="margin: 0 0 12px 0; font-size: 12px; color: #F5E6D3; opacity: 0.85; line-height: 1.5;">
-                      Desh ka Swaad, Tradition ke Saath. Our Next.js pre-launch portal is live with 100% pure desi ghee regional delicacies!
+                      Desh ka Swaad, Tradition ke Saath. Scaling India&apos;s authentic culinary artisans through precision cold supply chain and dedicated web &amp; mobile platforms.
                     </p>
                     <a href="https://swaddesh.in" target="_blank" class="swaddesh-cta" style="display: inline-block; background-color: #5A0F1C; color: #FAF7F2; text-decoration: none; font-size: 11px; font-weight: bold; font-family: monospace; padding: 9px 18px; border-radius: 20px; border: 1px solid #D4AF37; letter-spacing: 1px;">
                       VISIT SWADDESH.IN &rarr;
@@ -110,9 +110,9 @@ function getConfirmationEmailHtml(name: string, message: string, timestamp: stri
                   ONLINE CHANNELS:
                 </p>
                 <p style="margin: 0; font-size: 12px; line-height: 1.8;">
-                  <a href="https://linkedin.com/in/shreyansh-kumar-tiwari" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; margin-right: 14px; font-weight: 600;">LinkedIn &rarr;</a>
-                  <a href="https://github.com/shreyaanshtiwari" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; margin-right: 14px; font-weight: 600;">GitHub &rarr;</a>
-                  <a href="https://instagram.com/shreyaansh.tiwari" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; font-weight: 600;">Instagram (@shreyaansh.tiwari) &rarr;</a>
+                  <a href="https://instagram.com/prasoon_sharma8" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; margin-right: 14px; font-weight: 600;">Instagram (@prasoon_sharma8) &rarr;</a>
+                  <a href="https://linkedin.com/in/prasoon-sharma" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; margin-right: 14px; font-weight: 600;">LinkedIn &rarr;</a>
+                  <a href="https://swaddesh.in" target="_blank" class="social-link" style="color: #ECC865; text-decoration: none; font-weight: 600;">SwadDesh.in &rarr;</a>
                 </p>
               </div>
             </td>
@@ -122,7 +122,7 @@ function getConfirmationEmailHtml(name: string, message: string, timestamp: stri
           <tr>
             <td class="footer-pad" style="background-color: #0C0709; padding: 16px 20px; text-align: center; border-top: 1px solid #2A161E;">
               <p style="margin: 0; font-size: 10px; font-family: monospace; color: #8E7B74; line-height: 1.5;">
-                &copy; 2026 Shreyansh Kumar Tiwari &bull; India (IST)
+                &copy; 2026 Prasoon Sharma &bull; SwadDesh Operations &bull; India (IST)
               </p>
             </td>
           </tr>
@@ -192,7 +192,7 @@ function getAdminNotificationEmailHtml(name: string, senderEmail: string, messag
                 </tr>
               </table>
 
-              <a href="mailto:${senderEmail}?subject=Re:%20Your%20message%20to%20Shreyansh%20Tiwari" class="reply-btn" style="display: inline-block; background-color: #5A0F1C; color: #FAF7F2; text-decoration: none; font-size: 12px; font-weight: bold; font-family: monospace; padding: 11px 22px; border-radius: 25px; border: 1px solid #D4AF37; letter-spacing: 1px;">
+              <a href="mailto:${senderEmail}?subject=Re:%20Your%20message%20to%20Prasoon%20Sharma" class="reply-btn" style="display: inline-block; background-color: #5A0F1C; color: #FAF7F2; text-decoration: none; font-size: 12px; font-weight: bold; font-family: monospace; padding: 11px 22px; border-radius: 25px; border: 1px solid #D4AF37; letter-spacing: 1px;">
                 REPLY TO ${name.toUpperCase()} &rarr;
               </a>
             </td>
@@ -241,31 +241,40 @@ export async function POST(request: Request) {
       try {
         const isSheetDb = sheetsWebhookUrl.includes('sheetdb.io');
 
-        // SheetDB requires matching column header names (Timestamp, Name, Email, Message, Source)
-        const sheetPayload = isSheetDb
-          ? {
-              data: [
-                {
-                  Timestamp: timestamp,
-                  Name: senderName,
-                  Email: recipientEmail,
-                  Message: message,
-                  Source: 'Portfolio Contact Terminal',
-                  timestamp: timestamp,
-                  name: senderName,
-                  email: recipientEmail,
-                  message: message,
-                  source: 'Portfolio Contact Terminal',
-                },
-              ],
-            }
-          : {
-              name: senderName,
-              email: recipientEmail,
-              message,
-              timestamp,
-              source: 'Portfolio Contact Terminal',
-            };
+        // SheetDB & Webhook payload supporting all column variations (Message, Messages, Note, Details, etc.)
+        const payloadData = {
+          Timestamp: timestamp,
+          timestamp: timestamp,
+          Date: timestamp,
+          date: timestamp,
+          Time: timestamp,
+          time: timestamp,
+          Name: senderName,
+          name: senderName,
+          Sender: senderName,
+          sender: senderName,
+          'Full Name': senderName,
+          'Sender Name': senderName,
+          Email: recipientEmail,
+          email: recipientEmail,
+          'Email Address': recipientEmail,
+          Message: message,
+          message: message,
+          Messages: message,
+          messages: message,
+          Note: message,
+          note: message,
+          Notes: message,
+          notes: message,
+          Details: message,
+          details: message,
+          'Project / Collaboration Details': message,
+          'Project Details': message,
+          Source: 'Prasoon Sharma Portfolio Contact Terminal',
+          source: 'Prasoon Sharma Portfolio Contact Terminal',
+        };
+
+        const sheetPayload = isSheetDb ? { data: [payloadData] } : payloadData;
 
         const sheetsRes = await fetch(sheetsWebhookUrl, {
           method: 'POST',
@@ -290,7 +299,8 @@ export async function POST(request: Request) {
     }
 
     // 2. Direct SMTP / Gmail Nodemailer Transport (for luxury automated confirmation email)
-    const gmailUser = (process.env.GMAIL_USER || process.env.EMAIL_USER || 'shreyanshtiwari812@gmail.com').replace(/['"]+/g, '').trim();
+    const gmailUser = (process.env.GMAIL_USER || process.env.EMAIL_USER || 'swaddesh111077@gmail.com').replace(/['"]+/g, '').trim();
+    const displayAlias = (process.env.GMAIL_ALIAS || 'prasoonsharma@swaddesh.in').replace(/['"]+/g, '').trim();
     const rawPass = process.env.GMAIL_APP_PASSWORD || process.env.EMAIL_APP_PASSWORD || process.env.SMTP_PASSWORD || '';
     const cleanPass = rawPass.replace(/['"]+/g, '').replace(/\s+/g, '').trim();
 
@@ -306,21 +316,21 @@ export async function POST(request: Request) {
 
         // (A) Send personalized luxury dark confirmation email directly to sender's entered email
         const autoReplyInfo = await transporter.sendMail({
-          from: `"Shreyansh Kumar Tiwari" <${gmailUser}>`,
+          from: `"Prasoon Sharma (SwadDesh)" <${displayAlias}>`,
           to: recipientEmail,
-          replyTo: gmailUser,
+          replyTo: displayAlias,
           subject: `Transmission Received • Thank you for reaching out, ${senderName}!`,
           html: getConfirmationEmailHtml(senderName, message, timestamp),
         });
         autoReplySent = true;
         console.log(`[Contact API] Auto-reply sent to ${recipientEmail}, messageId: ${autoReplyInfo.messageId}`);
 
-        // (B) Send alert notification to Shreyansh (Display Name set to Sender's Name)
+        // (B) Send alert notification to Prasoon (sent to primary Gmail swaddesh111077@gmail.com)
         const notifInfo = await transporter.sendMail({
           from: `"${senderName} (via Portfolio)" <${gmailUser}>`,
           to: gmailUser,
           replyTo: `"${senderName}" <${recipientEmail}>`,
-          subject: `⚡ New Message from ${senderName} (${recipientEmail})`,
+          subject: `⚡ New Transmission from ${senderName} (${recipientEmail})`,
           html: getAdminNotificationEmailHtml(senderName, recipientEmail, message, timestamp),
         });
         notificationSent = true;
@@ -348,7 +358,7 @@ export async function POST(request: Request) {
             from_email: recipientEmail,
             message: message,
             timestamp: timestamp,
-            to_name: 'Shreyansh',
+            to_name: 'Prasoon Sharma',
           },
           {
             publicKey: publicKey,

@@ -3,11 +3,11 @@
 import React, { useRef } from 'react';
 import Image from 'next/image';
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
-import { Code2, Server, Database } from 'lucide-react';
+import { Layers, Truck, Store, TrendingUp } from 'lucide-react';
 import { portfolioData } from '@/data/content';
 
 export const AboutSection: React.FC = () => {
-  const { about } = portfolioData;
+  const { about, personal } = portfolioData;
   const cardRef = useRef<HTMLDivElement | null>(null);
 
   // Mouse tilt physics for profile card
@@ -41,41 +41,40 @@ export const AboutSection: React.FC = () => {
   return (
     <section
       id="about"
-      className="relative py-20 sm:py-28 px-5 sm:px-8 lg:px-12 max-w-7xl mx-auto w-full border-t border-[#2A161E]/60 overflow-hidden"
+      className="relative py-16 sm:py-24 px-3 sm:px-6 max-w-[1440px] mx-auto w-full border-t border-[#2A161E]/60 overflow-hidden"
     >
       {/* Background Atmosphere */}
       <div className="absolute inset-0 -z-20 overflow-hidden pointer-events-none">
         <Image
           src="/backgrounds/bg_02_manifesto.jpg"
-          alt="Architectural drafting and flowing gold thread"
+          alt="Architectural study space and tactile materials"
           fill
-          className="object-cover object-top opacity-25"
+          className="object-cover object-center opacity-25"
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0C0709] via-[#0C0709]/85 to-[#0C0709]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0C0709] via-[#0C0709]/80 to-[#0C0709]" />
       </div>
 
       {/* Atmospheric Maroon Glow */}
       <div className="absolute top-1/3 left-[-5%] w-[400px] h-[400px] bg-[#5A0F1C]/20 rounded-full blur-[150px] pointer-events-none -z-10" />
 
-      {/* Section Header Connector */}
-      <div className="flex items-center gap-3 mb-10 sm:mb-14 relative z-10">
+      {/* Section Eyebrow Header */}
+      <div className="flex items-center gap-3 mb-12 sm:mb-16 relative z-10">
         <div className="w-10 sm:w-16 h-[1px] bg-[#D4AF37]" />
         <span className="font-mono text-xs text-[#D4AF37] uppercase tracking-widest bg-[#150D11]/80 px-3 py-1 rounded-full border border-[#D4AF37]/25">
           {about.eyebrow}
         </span>
       </div>
 
-      {/* Main Asymmetric Grid */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center relative z-10">
-        {/* Left Column: 3D Interactive Profile Card & Floating Tech Badges */}
-        <div className="lg:col-span-5 flex justify-center">
+      {/* Main Grid Composition: Left 3D Profile Frame, Right Bio & Principles */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start relative z-10">
+        {/* Left Column: Interactive 3D Holographic Profile Frame */}
+        <div className="lg:col-span-5 flex flex-col items-center">
           <div
             ref={cardRef}
             onMouseMove={handleMouseMove}
             onMouseLeave={handleMouseLeave}
-            style={{ perspective: 1000 }}
-            className="relative w-full max-w-sm group cursor-pointer"
+            className="relative w-full max-w-[400px] perspective-1000 group cursor-pointer"
           >
             {/* Ambient Gold Aura */}
             <div className="absolute -inset-2 bg-gradient-to-r from-[#D4AF37]/20 via-[#5A0F1C]/40 to-[#D4AF37]/20 rounded-2xl blur-xl opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
@@ -100,40 +99,40 @@ export const AboutSection: React.FC = () => {
                 {/* Profile Card Footer Overlay */}
                 <div className="absolute bottom-0 left-0 right-0 p-5 space-y-1">
                   <span className="font-mono text-[10px] text-[#D4AF37] tracking-widest uppercase block">
-                    FOUNDER & BUILDER
+                    {about.profileRole || "CO-FOUNDER & COO"}
                   </span>
                   <h3 className="font-editorial text-2xl font-bold text-[#FAF7F2]">
-                    Shreyansh Tiwari
+                    {personal.name}
                   </h3>
                   <p className="font-mono text-[11px] text-[#F5E6D3]/75">
-                    B.Tech CSE • Full Stack Vibe Coder
+                    {about.profileSubtitle || "Operations & Strategy • SwadDesh"}
                   </p>
                 </div>
               </div>
 
-              {/* Floating Technology Badges on 3D Plane - Positioned cleanly away from bottom text */}
+              {/* Floating Operations Badges on 3D Plane */}
               <div
                 style={{ transform: 'translateZ(30px)' }}
                 className="absolute top-6 -left-3 sm:-left-5 bg-[#150D11]/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-[#D4AF37]/40 shadow-xl flex items-center gap-2 z-20"
               >
-                <Code2 className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Next.js &amp; React</span>
+                <Layers className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Operations &amp; Scale</span>
               </div>
 
               <div
                 style={{ transform: 'translateZ(35px)' }}
                 className="absolute top-20 -right-3 sm:-right-5 bg-[#150D11]/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-[#D4AF37]/40 shadow-xl flex items-center gap-2 z-20"
               >
-                <Server className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Java &amp; Spring Boot</span>
+                <Truck className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Supply Chain &amp; Logistics</span>
               </div>
 
               <div
                 style={{ transform: 'translateZ(25px)' }}
                 className="absolute top-[215px] sm:top-[255px] -left-3 sm:-left-5 bg-[#150D11]/95 backdrop-blur-md px-3 py-1.5 rounded-lg border border-[#D4AF37]/40 shadow-xl flex items-center gap-2 z-20"
               >
-                <Database className="w-3.5 h-3.5 text-[#D4AF37]" />
-                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Postgres &amp; Supabase</span>
+                <Store className="w-3.5 h-3.5 text-[#D4AF37]" />
+                <span className="font-mono text-[10px] text-[#FAF7F2] font-semibold">Artisan Network</span>
               </div>
             </motion.div>
           </div>

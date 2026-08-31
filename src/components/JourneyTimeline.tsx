@@ -49,7 +49,7 @@ export const JourneyTimeline: React.FC = () => {
           </h2>
         </div>
         <p className="font-mono text-xs text-[#8E7B74] max-w-sm leading-relaxed">
-          From low-level computational systems to architecting full-stack production platforms and founding SwadDesh.
+          From foundational market strategy and artisan ecosystems to scaling supply chain networks and co-founding SwadDesh.
         </p>
       </div>
 

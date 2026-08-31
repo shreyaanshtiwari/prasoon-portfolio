@@ -43,7 +43,7 @@ export const ProjectsSection: React.FC = () => {
           </h2>
         </div>
         <p className="font-mono text-xs text-[#8E7B74] max-w-sm leading-relaxed">
-          Production software and open-source systems engineered with performance, clear boundaries, and purpose.
+          Operational platforms, supply chain frameworks, and venture systems executed with precision, scale, and purpose.
         </p>
       </div>
 

@@ -12,15 +12,24 @@ import {
   Cloud,
   Sparkles,
   Layers,
+  Truck,
+  Store,
+  TrendingUp,
 } from 'lucide-react';
 import { portfolioData } from '@/data/content';
 
 export const SkillsMatrix: React.FC = () => {
   const { skills } = portfolioData;
-  const [activeCategory, setActiveCategory] = useState<string>('frontend');
+  const [activeCategory, setActiveCategory] = useState<string>(skills.categories[0]?.id || 'operations');
 
   const getCategoryIcon = (iconName: string) => {
     switch (iconName) {
+      case 'Truck':
+        return <Truck className="w-4 h-4" />;
+      case 'Store':
+        return <Store className="w-4 h-4" />;
+      case 'TrendingUp':
+        return <TrendingUp className="w-4 h-4" />;
       case 'Layout':
         return <Layout className="w-4 h-4" />;
       case 'Server':
